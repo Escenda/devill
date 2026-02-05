@@ -2,6 +2,7 @@
 # Local build/run artifacts
 /tmp
 packages/server/data
+packages/web/.svelte-kit
 
 # Logs
 logs
